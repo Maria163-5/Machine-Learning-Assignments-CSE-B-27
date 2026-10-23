@@ -31,3 +31,26 @@ Multiple Linear Regression performs better than Simple Linear Regression, with l
 1. Open the notebook in Google Colab.
 2. Select **Runtime → Run all**.
 3. No dataset download is needed, because scikit-learn provides it.
+
+
+
+## Assignment 2: Decision Tree Classification using the Wine Dataset
+
+**Dataset:** Wine dataset (`sklearn.datasets.load_wine`): 178 samples, 13 chemical features, 3 wine classes.
+
+- Decision Tree Classifier using **entropy** as the splitting criterion, trained on 80% of the data and tested on 20% (`random_state=42`).
+- Evaluated with accuracy and a confusion matrix, and the tree is visualized with `plot_tree()`.
+
+| Metric | Value |
+|---|---|
+| Accuracy | 0.9167 |
+| Root node feature | od280/od315_of_diluted_wines (<= 2.19) |
+
+**Conclusion:** The tree classifies most wines correctly, with the few errors in class 2. The root node is the feature giving the highest information gain, so it makes the most informative first split and shapes the rest of the tree.
+
+## How to run
+
+1. Open a notebook in Google Colab.
+2. Select **Runtime → Run all**.
+3. No dataset download is needed, because scikit-learn provides the datasets.
+
